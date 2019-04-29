@@ -10,6 +10,7 @@
 | Smith, Colin | [Environmental Data Initiative](https://environmentaldatainitiative.org/) | | | @c0linsmth |
 |Todd-Brown, Katherine | Wilfrid Laurier University| | | @KatheMathBio|
 | Vanderbilt, Kristin | [Environmental Data Initiative](https://environmentaldatainitiative.org/), [Florida Coastal Everglades LTER](http://fcelter.fiu.edu/) | | | @vanderbik |
+|Wardrup, Jocelyn | University of Delaware | | | |
 
 
 
