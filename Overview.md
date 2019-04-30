@@ -2,7 +2,7 @@
 
 ### Synopsis:
 
-The Environmental Data Initiative (EDI) is hosting a hackathon on June 12 to 14, 2018 at the University of New Mexico, Albuquerque, NM. The event brings together a diverse group of people to collaboratively design and work on code that supports the activities of information managers and scientists working with environmental data.  The event is designed as a hands-on, participant driven workshop.  Participants will break into subgroups to collaboratively tackle self-selected work targets.
+The Environmental Data Initiative (EDI) is hosting a hackathon on June 11 to 13, 2019 at the University of New Mexico, Albuquerque, NM. The event brings together a diverse group of people to collaboratively design and work on code that supports the activities of information managers and scientists working with environmental data.  The event is designed as a hands-on, participant driven workshop.  Participants will break into subgroups to collaboratively tackle coding projects.
 
 ### Motivation and Goals:
 
