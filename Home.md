@@ -9,7 +9,7 @@ List of important links:
 * [Call for participation](https://environmentaldatainitiative.org/events/training-webinars-workshops/edi-hackathon-announcement/)
 * Overview (TBD)
 * [Code of conduct](https://environmentaldatainitiative.org/about/environmental-data-initiative-code-of-conduct/)
-* [Agenda] (https://docs.google.com/document/d/1jJGbY9Y_o4olEgrUiaAqmD07Bei696HZuJZga9DT4gs/edit) 
+* [Agenda](https://docs.google.com/document/d/1jJGbY9Y_o4olEgrUiaAqmD07Bei696HZuJZga9DT4gs/edit) 
 * [Share your ideas before the hackathon](https://github.com/IMCR-Hackathon/Hackathon-Central-2019/issues)
 * [List of participants](https://github.com/IMCR-Hackathon/Hackathon-Central-2019/wiki/List-of-participants)
 * [Logistics](https://github.com/IMCR-Hackathon/Hackathon-Central-2019/wiki/Logistics)
