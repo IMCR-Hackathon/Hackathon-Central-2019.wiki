@@ -1,6 +1,6 @@
 ### Where and when
 
-**Dates:** Tuesday June 12 (08:30) through Thursday June 14 (17:30)
+**Dates:** Tuesday June 11 (08:30) through Thursday June 13 (17:30)
 
 **Hackathon location:** [CERIA building, University of New-Mexico, Albuquerque, NM](https://goo.gl/maps/azE3uVfMa8w)
 
@@ -10,11 +10,11 @@
 
 **Travel to Albuquerque, NM:** Your travel arrangements have been coordinated and finalized by Carol Jenkins-Espniosa; you should have already received all travel details in a separate email. If you have any remaining travel questions, please contact Carol at carol.jenkins@wisc.edu.
 
-**Airport to hotel:** No shuttle is available from the airport to the hotel. You will have to take a taxi. Try to carpool with fellow hackathon participants.
+**Airport to hotel:** No shuttle is available from the airport to the hotel. You will have to take a taxi, Uber or Lyft. Try to carpool with fellow hackathon participants.
 
 **Getting to UNM and back to the Hyatt:** You can take the Red Line bus (#766) from the [Uptown Transit Center](https://goo.gl/maps/wQf8z1Jr1gr) to UNM and get off at the [Central @ Yale stop](https://goo.gl/maps/dhYNCrz86fL2). Bus fare is $1 per ride or $6 for a 3-day pass (unlimited rides). Passes may be purchased from the Uptown Transit Center kiosk. [Get bus schedules here](http://planyourride.cabq.gov/hiwire?.a=iScheduleLookup&.s=3505dbcb).
 
-**Hotel to airport:** No shuttle is available from the hotel to the airport. You will have to take a taxi. Try to carpool with fellow hackathon participants.
+**Hotel to airport:** No shuttle is available from the hotel to the airport. You will have to take a taxi, Uber of Lyft. Try to carpool with fellow hackathon participants.
 
 ### Hotel
 
