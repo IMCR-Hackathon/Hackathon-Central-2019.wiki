@@ -1,6 +1,6 @@
-|Name|Institution|Flight Arrival|Flight Departure|Twitter Handle|
-|----|-----------|---------------|-------|-------|
-| EDI | [Environmental Data Initiative](https://environmentaldatainitiative.org/) | | | @EDIgotdata |
+|Name|Institution|Twitter Handle|
+|----|-----------|-------|
+| EDI | [Environmental Data Initiative](https://environmentaldatainitiative.org/)|@EDIgotdata |
 | Hallmark, Alesia | University of New Mexico | | | |
 | Kui, Li | University of California Santa Barbara | | | | 
 | Mercer, Jason | University of Wyoming | | | |
