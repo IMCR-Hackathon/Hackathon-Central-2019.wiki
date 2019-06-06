@@ -24,7 +24,7 @@
 
 ### Meals and other related activities
 
-[Breakfast is provided at the hotel 06:30-09:30](https://albuquerqueuptown.place.hyatt.com/en/hotel/dining/free-gallery-kitchen-breakfast.html). All other meals will be “on your own”, a per diem will be reimbursed for all meals not included as hackathon functions.
+Meals will be “on your own”, and a per diem will be reimbursed for all meals not otherwise provided.
 
 Good coffee/espresso can be found at [Satellite Coffee in the Student Union Building](https://goo.gl/maps/7vcbTgM179R2).
 
