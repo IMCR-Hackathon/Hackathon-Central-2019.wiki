@@ -13,10 +13,5 @@ List of important links:
 * [Share your ideas before the hackathon](https://github.com/IMCR-Hackathon/Hackathon-Central-2019/issues)
 * [List of participants](https://github.com/IMCR-Hackathon/Hackathon-Central-2019/wiki/List-of-participants)
 * [Logistics](https://github.com/IMCR-Hackathon/Hackathon-Central-2019/wiki/Logistics)
-* Resources:
-
-* Pre-hackathon webinar (2019-04-26 11:00 EDT)
-* [Google Drive](https://drive.google.com/drive/folders/1R6bSP-dDQNYxYWpgNl0_SL2gTkXtY-Bu)
-
 
 This wiki is based on that of the [iDigBio API Hackathon Command Center](https://github.com/idigbio-api-hackathon/HackathonCentral/wiki)
