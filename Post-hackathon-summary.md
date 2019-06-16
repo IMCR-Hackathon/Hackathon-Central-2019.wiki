@@ -1,1 +1,1 @@
-TBD
+[John's notes](https://github.com/IMCR-Hackathon/Hackathon-Central-2019/blob/master/hackathon_notes_by_jhp.pdf)
